@@ -1,3 +1,65 @@
 # Party Data modal Assignment 
 
 When I started to study the party data model, it was confusing that so many entities were connected and shared relationships like one-to-one, one-to-many, many-to-many, and many-to-one. But in the data modal, I have seen I patten to identify entities that are main in the data modal like suffix and prefixes in the names of the entities there is one common prefix which is using in most of the table of party data modal is **Party** keyword there are many entities which have direct and indirect connections with **Party** the main **key** entity this entity shares **partyId** which is unique and shared through whole data modal to identify and party unique in whole system.
+
+### Here we have a sample JSON data for inserting according to the data modal.
+
+***
+{
+	“firstName”:”Abhishek”,
+	“lastName”:”Verma”,
+	“mobileNo”:”9998887776”,
+	“gender”:”M”,
+	“height”:”5.9”,
+	“weight”:”82”,
+	“email”:”abhishek.verma@hotwaxsystems.com”
+	“address”:[
+		{
+			“firstName”:”Abhishek”
+			“lastName”:”Verma”
+			“houseNo”:”110”
+			“streetAddress”:null,
+			“area”:”Rajendra Nagar”,
+			“city”:”Indore”,
+			“state”:”Madhya Pradesh”,
+			“country”:”India”,
+			“postalCode”:”452012”,
+			“addressType”:”Home”
+		},
+		{
+			“name”:”P.M.B. Gujrati Science College”
+			“houseNo”:”1”
+			“streetAddress”:”Nasiya Rd, Luniyapura”,
+			“area”:”Chhoti Gwaltoli”,
+			“city”:”Indore”,
+			“state”:”Madhya Pradesh”,
+			“country”:”India”,
+			“postalCode”:”452001”,
+			“addressType”:”UG College”
+		},
+		{
+			“name”:”Medicaps University”
+			“houseNo”:null
+			“streetAddress”:”AB Rd, Pigdamber”,
+			“area”:”Rau”,
+			“city”:”Indore”,
+			“state”:”Madhya Pradesh”,
+			“country”:”India”,
+			“postalCode”:”453331”,
+			“addressType”:”PG College”
+		},
+		{
+			“name”:”Hotwax Systems”
+			“houseNo”:”80”
+			“streetAddress”:”Scheme Number 78”,
+			“area”:”Part II, Vijay Nagar”,
+			“city”:”Indore”,
+			“state”:”Madhya Pradesh”,
+			“country”:”India”,
+			“postalCode”:”452010”,
+			“addressType”:”Office”
+		}
+
+	]
+}
+***
