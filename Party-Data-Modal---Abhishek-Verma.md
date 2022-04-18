@@ -7,57 +7,57 @@ When I started to study the party data model, it was confusing that so many enti
 ```JSON
 {
 	"firstName":"Abhishek",
-	“lastName”:”Verma”,
-	“mobileNo”:”9998887776”,
-	“gender”:”M”,
-	“height”:”5.9”,
-	“weight”:”82”,
-	“email”:”abhishek.verma@hotwaxsystems.com”
-	“address”:[
+	"lastName":"Verma",
+	"mobileNo":"9998887776",
+	"gender":"M",
+	"height":"5.9",
+	"weight":"82",
+	"email":"abhishek.verma@hotwaxsystems.com"
+	"address":[
 		{
-			“firstName”:”Abhishek”
-			“lastName”:”Verma”,
-			“houseNo”:”110”,
-			“streetAddress”:null,
-			“area”:”Rajendra Nagar”,
-			“city”:”Indore”,
-			“state”:”Madhya Pradesh”,
-			“country”:”India”,
-			“postalCode”:”452012”,
-			“addressType”:”Home”
+			"firstName":"Abhishek"
+			"lastName":"Verma",
+			"houseNo":"110",
+			"streetAddress":null,
+			"area":"Rajendra Nagar",
+			"city":"Indore",
+			"state":"Madhya Pradesh",
+			"country":"India",
+			"postalCode":"452012",
+			"addressType":"Home"
 		},
 		{
-			“name”:”P.M.B. Gujrati Science College”
-			“houseNo”:”1”,
-			“streetAddress”:”Nasiya Rd, Luniyapura”,
-			“area”:”Chhoti Gwaltoli”,
-			“city”:”Indore”,
-			“state”:”Madhya Pradesh”,
-			“country”:”India”,
-			“postalCode”:”452001”,
-			“addressType”:”UG College”
+			"name":"P.M.B. Gujrati Science College"
+			"houseNo":"1",
+			"streetAddress":"Nasiya Rd, Luniyapura",
+			"area":"Chhoti Gwaltoli",
+			"city":"Indore",
+			"state":"Madhya Pradesh",
+			"country":"India",
+			"postalCode":"452001",
+			"addressType":"UG College"
 		},
 		{
-			“name”:”Medicaps University”
-			“houseNo”:null,
-			“streetAddress”:”AB Rd, Pigdamber”,
-			“area”:”Rau”,
-			“city”:”Indore”,
-			“state”:”Madhya Pradesh”,
-			“country”:”India”,
-			“postalCode”:”453331”,
-			“addressType”:”PG College”
+			"name":"Medicaps University"
+			"houseNo":null,
+			"streetAddress":"AB Rd, Pigdamber",
+			"area":"Rau",
+			"city":"Indore",
+			"state":"Madhya Pradesh",
+			"country":"India",
+			"postalCode":"453331",
+			"addressType":"PG College"
 		},
 		{
-			“name”:”Hotwax Systems”
-			“houseNo”:”80”
-			“streetAddress”:”Scheme Number 78”,
-			“area”:”Part II, Vijay Nagar”,
-			“city”:”Indore”,
-			“state”:”Madhya Pradesh”,
-			“country”:”India”,
-			“postalCode”:”452010”,
-			“addressType”:”Office”
+			"name":"Hotwax Systems"
+			"houseNo":"80",
+			"streetAddress":"Scheme Number 78",
+			"area":"Part II, Vijay Nagar",
+			"city":"Indore",
+			"state":"Madhya Pradesh",
+			"country":"India",
+			"postalCode":"452010",
+			"addressType":"Office"
 		}
 	]
 }
