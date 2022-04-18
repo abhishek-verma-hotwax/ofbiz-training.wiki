@@ -61,3 +61,9 @@ When I started to study the party data model, it was confusing that so many enti
 		}
 	]
 }
+
+Now, we have our sample JSON data then we are inserting this data into systems using queries 
+
+1. we insert the master entity query to get the **partyId**
+`insert into party (party_id,party_type_id,status_id) values ('3000','PERSON','PARTY_ENABLED')`
+
