@@ -70,6 +70,8 @@ Now, we have our sample JSON data then we are inserting this data into systems u
 insert into party (party_id,party_type_id,status_id) values ('3000','PERSON','PARTY_ENABLED')
 ```
 
+> Person entity has the foreign key relationship with the party as its parent entity so each time when we add a new person we always have to create a new party. (it has many-to-one relation ship with the **Party** entity)
+
 2. Secondly we create the person using the **partyId** 
 ```SQL
 (party_id,first_name,last_name,personal_title,gender,birth_date,height,weight) values ('3000','Abhishek','Verma','Mr.','M','1997-07-23',5.9,83)
