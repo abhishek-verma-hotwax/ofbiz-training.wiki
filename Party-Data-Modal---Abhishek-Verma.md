@@ -81,3 +81,16 @@ Now, we have our sample JSON data then we are inserting this data into systems u
 `insert into postal_address (contact_mech_id,to_name,attn_name,address1,address2,house_number,city,postal_code,country_geo_id,state_province_geo_id) values ('3002','abhishek verma',’Home’,'Parashar Nagar','Rajendra Nagar',44,'Indore','452012','IND','IN-MP')`
 `insert into party_contact_mech (party_id,contact_mech_id,from_date) values ('3000','3000','2000-01-01 00:00:00')`
 
+`insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('3003','POSTAL_ADDRESS',null)`
+`insert into postal_address (contact_mech_id,to_name,attn_name,address1,address2,house_number,city,postal_code,country_geo_id,state_province_geo_id) values ('3003','P.M.B. Gujrati Science College','UG College','Nasiya Rd, Luniyapura','Chhoti Gwaltoli',1,'Indore','452001','IND','IN-MP')`
+`insert into party_contact_mech (party_id,contact_mech_id,from_date) values ('3000','3003','2000-01-02 01:00:02')`
+
+`insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('3004','POSTAL_ADDRESS',null)`
+`insert into postal_address (contact_mech_id,to_name,attn_name,address1,address2,house_number,city,postal_code,country_geo_id,state_province_geo_id) values ('3004','Medicaps University','PG College','AB Rd, Pigdamber','rau',null,'Indore','453331','IND','IN-MP')`
+`insert into party_contact_mech (party_id,contact_mech_id,from_date) values ('3000','3004','2000-01-01 00:00:04')`
+
+`insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('3005','POSTAL_ADDRESS',null)`
+`insert into postal_address (contact_mech_id,to_name,attn_name,address1,address2,house_number,city,postal_code,country_geo_id,state_province_geo_id) values ('3005','Hotwax Systems','Office','Scheme Number 78','Part II, Vijay Nagar',80,'Indore','452010','IND','IN-MP')`
+`insert into party_contact_mech (party_id,contact_mech_id,from_date) values ('3000','3005','2000-01-01 00:00:05')`
+
+
