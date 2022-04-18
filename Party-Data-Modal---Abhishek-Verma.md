@@ -62,8 +62,22 @@ When I started to study the party data model, it was confusing that so many enti
 	]
 }
 
+### Data Insertion
 Now, we have our sample JSON data then we are inserting this data into systems using queries 
 
-1. we insert the master entity query to get the **partyId**
+1. First we insert record into the master entity query to get the **partyId**
 `insert into party (party_id,party_type_id,status_id) values ('3000','PERSON','PARTY_ENABLED')`
+
+2. Secondly we create the person using the **partyId** 
+`(party_id,first_name,last_name,personal_title,gender,birth_date,height,weight) values ('3000','Abhishek','Verma','Mr.','M','1997-07-23',5.9,83)`
+
+3. Then we add the contact information of the person
+`insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('3000','EMAIL_ADDRESS','abhishek.verma@hotwaxsystems.com')`
+
+`insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('3001','TELECOM_NUMBER',null)`
+`insert into telecom_number (contact_mech_id,country_code,contact_number) values ('3001','91',9998887776)`
+
+`insert into contact_mech (contact_mech_id,contact_mech_type_id,info_string) values ('3002','POSTAL_ADDRESS',null)`
+`insert into postal_address (contact_mech_id,to_name,attn_name,address1,address2,house_number,city,postal_code,country_geo_id,state_province_geo_id) values ('3002','abhishek verma',’Home’,'Parashar Nagar','Rajendra Nagar',44,'Indore','452012','IND','IN-MP')`
+`insert into party_contact_mech (party_id,contact_mech_id,from_date) values ('3000','3000','2000-01-01 00:00:00')`
 
