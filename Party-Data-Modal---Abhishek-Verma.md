@@ -2,7 +2,7 @@
 
 When I started to study the party data model, it was confusing that so many entities were connected and shared relationships like one-to-one, one-to-many, many-to-many, and many-to-one. But in the data modal, I have seen I patten to identify entities that are main in the data modal like suffix and prefixes in the names of the entities there is one common prefix which is using in most of the table of party data modal is **Party** keyword there are many entities which have direct and indirect connections with **Party** the main **key** entity this entity shares **partyId** which is unique and shared through whole data modal to identify and party unique in whole system.
 
-### Here we have a sample JSON data for inserting according to the data modal.
+#Here we have a sample JSON data for inserting according to the data modal.
 
 ```JSON
 {
@@ -62,7 +62,7 @@ When I started to study the party data model, it was confusing that so many enti
 	]
 }
 ```
-### Data Insertion
+# Data Insertion
 Now, we have our sample JSON data then we are inserting this data into systems using queries 
 
 1. First we insert record into the master entity query to get the **partyId**
